@@ -116,7 +116,7 @@ categories: 经验
 
 ![eUICC 白卡写入 eSIM 实操流程](/assets/images/2026-07-28/05-flowchart-euicc-esim-steps.webp)
 
-## 参考
+## 4. 参考
 
 - Giffgaff终极方案，90元搞定海外手机号和 AI 订阅验证：<https://www.xiaoming.io/giffgaff>
 - Giffgaff eSIM直装版：直接获取eSIM激活码 <https://simonmy.com/posts/giffgaff-esim-mod-apk.html>
